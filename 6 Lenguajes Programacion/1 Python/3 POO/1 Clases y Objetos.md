@@ -14,15 +14,15 @@ Los métodos de clase son funciones que se definen dentro de una clase y solo pu
 ```python 
 #!/usr/bin/env python3 
 
-class Persona:                                # Así creamos una clase 
+class Persona:                               # Así creamos una clase 
 	def __init__(self, nombre, edad):        # Así creamos un contructor (método)
 		self.nombre = nombre
 		self.edad = edad 
 
-	def saludo(self):
+	def saludo(self):        # Persona.saludo(omar)
 		return f"Hola soy {self.nombre} y tengo {self.edad} años"
 
-omar = Persona("Omar", 28)                    # Así creamos un objeto con sus atributos (Instancia)
+omar = Persona("Omar", 28)   # Así creamos un objeto con sus atributos (Instancia)
 print(omar.saludo())
 ```
 
@@ -57,13 +57,13 @@ class CuentaBanc:
 		self.dinero += deposito
 		return f"\n[+] [{self.nombre}] Se han depositado {deposito} dolares, actualmente tienes {self.dinero} dolares"
 
-	def Retirar(self, retirar)
+	def Retirar(self, retirar):
 		if retirar > self.dinero:
 			return f"\n[!] [{self.nombre}] Operación denegada: Fondos insuficientes\n"
 		self.dinero -= retirar 
 		return f"\n[+] [{self.nombre}] Se han retirado {retirar} dolares, actualmente tienes {self.dinero} dolares"
 
-omar = CuentaBanc("123345", "Omar Villa", 1000)
+omar = CuentaBanc("123345", "Omar Villa", 1000)  # Cuenta, Nombre, Cantidad de dinero 
 
 print(omar.Depositar(500))
 print(omar.Retirar(200))
@@ -86,20 +86,20 @@ class Rectangulo:
 		self.ancho = ancho 
 		self.alto = alto
 
-	@property       # Declaramos un decorador
+	@property       # Declaramos un decorador donde se menciona que es una propiedad 
 	def area(self):
 		return self.ancho * self.alto
 
-	def __str__(self):                            # Método especial 'str'
+	def __str__(self):   # Método especial 'str'
 		return f"\n[+] Propiedades del rectangulo: [Ancho: {self.ancho}][Alto: {self.alto}]"
 
-	def __eq__(self, otro):                       # Método especial de igualdad
+	def __eq__(self, otro):  # Método especial de igualdad
 		return self.ancho == otro.ancho and self.alto == otro.alto
 
 rect1 = Rectangulo(20, 80)
 rect2 = Rectangulo(10, 60)
 
-print(rect1)    # Debes de poner el método 'str' para que en lugar de que te salga que es un objeto te muestre sus propiedades
+print(rect1)    # Debes de poner el método 'str' para mostrar las propiedades del objeto 
 print(f"\n[+] El área es {rect1.area}") # Usas el decorador 'property' y así no es necesario usar '()' para llamar al método
 print(f"\n[+] Son iguales? -> {rect1 == rect2}") # Usa el método 'eq' para poder comparar los dos objetos
 ```
