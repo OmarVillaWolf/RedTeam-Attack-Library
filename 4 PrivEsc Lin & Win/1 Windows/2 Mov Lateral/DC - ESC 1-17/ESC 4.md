@@ -118,6 +118,11 @@ Paso 6:
 NOTA:
 	- Si no funciona utilizar 'WMIExec2' para la evasión y conexión mediante WMI
 	- Puede que el usuario 'Administrator' no funcione, por lo que se debe de ver en Bloodhound que otros usuarios son admin y emitir el certificaado a su nombre. 
+
+
+Paso 7:
+# Revertir el template a su configuraación original 
+❯ certipy-ad template -u user@domain.local -p 'P@$$w0rd123!' -dc-ip IP_DC -template 'Template_Name' -write-default-configuration Original.json 
 ```
 
 ## ESC 4: Forma 2 - AD antiguo
