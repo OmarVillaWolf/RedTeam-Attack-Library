@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4 PrivEsc Lin & Win/1 Windows/2 Mov Lateral/DC - ESC 1-17/ESC 1.md",
+                "file": "2 Ports/3 DC (Domain Controller)/445 SMB - NXC  PsExec.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ESC 1"
+              "title": "445 SMB - NXC  PsExec"
             }
           },
           {
@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4 PrivEsc Lin & Win/1 Windows/2 Mov Lateral/DC - ESC 1-17/ESC 2.md",
+                "file": "4 PrivEsc Lin & Win/1 Windows/2 Mov Lateral/DC - ESC 1-17/ESC 4.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ESC 2"
+              "title": "ESC 4"
             }
           }
         ],
@@ -266,8 +266,11 @@
   },
   "active": "a5ae8472c34f1b72",
   "lastOpenFiles": [
-    "4 PrivEsc Lin & Win/1 Windows/2 Mov Lateral/DC - ESC 1-17/ESC 1.md",
+    "4 PrivEsc Lin & Win/1 Windows/2 Mov Lateral/DC - ESC 1-17/ESC 3.md",
     "4 PrivEsc Lin & Win/1 Windows/2 Mov Lateral/DC - ESC 1-17/ESC 2.md",
+    "4 PrivEsc Lin & Win/1 Windows/2 Mov Lateral/DC - ESC 1-17/ESC 1.md",
+    "4 PrivEsc Lin & Win/1 Windows/2 Mov Lateral/DC - ESC 1-17/ESC 4.md",
+    "2 Ports/3 DC (Domain Controller)/445 SMB - NXC  PsExec.md",
     "4 PrivEsc Lin & Win/1 Windows/2 Mov Lateral/DC - ESC 1-17/ESC 17.md",
     "4 PrivEsc Lin & Win/1 Windows/2 Mov Lateral/DC - ESC 1-17/ESC 16.md",
     "4 PrivEsc Lin & Win/1 Windows/2 Mov Lateral/DC - ESC 1-17/ESC 15.md",
@@ -281,13 +284,10 @@
     "4 PrivEsc Lin & Win/1 Windows/2 Mov Lateral/DC - ESC 1-17/ESC 7.md",
     "4 PrivEsc Lin & Win/1 Windows/2 Mov Lateral/DC - ESC 1-17/ESC 6.md",
     "4 PrivEsc Lin & Win/1 Windows/2 Mov Lateral/DC - ESC 1-17/ESC 5.md",
-    "4 PrivEsc Lin & Win/1 Windows/2 Mov Lateral/DC - ESC 1-17/ESC 4.md",
-    "4 PrivEsc Lin & Win/1 Windows/2 Mov Lateral/DC - ESC 1-17/ESC 3.md",
     "4 PrivEsc Lin & Win/1 Windows/5 Persistencia/4 Registry Run Keys.md",
     "4 PrivEsc Lin & Win/1 Windows/5 Persistencia/3 Scheduled Tasks.md",
     "4 PrivEsc Lin & Win/1 Windows/0 Win PrivEsc Standalone.md",
     "4 PrivEsc Lin & Win/1 Windows/1 Win PrivEsc Dominio.md",
-    "2 Ports/3 DC (Domain Controller)/445 SMB - NXC  PsExec.md",
     "2.1 Tools/Fuzzers.md",
     "8 Active Directory/1 AD - Spartan/1 Enumeration/5 BloodHound.md",
     "2.1 Tools/Nmap - Rustscan.md",
