@@ -178,5 +178,5 @@ Paso 6:
 
 NOTA:
 	- Si no funciona utilizar 'WMIExec2' para la evasión y conexión mediante WMI
-	- Puede que el usuario 'Administrator' no funcione, por lo que se debe de ver en Bloodhound que otros usuarios son admin y emitir el certificaado a su nombre. 
+	- Puede que el usuario 'Administrator' no funcione, por lo que se debe de ver en Bloodhound que otros usuarios son admin y emitir el certificado a su nombre. 
 ```
