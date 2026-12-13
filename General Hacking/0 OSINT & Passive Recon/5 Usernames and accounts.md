@@ -8,6 +8,8 @@ Tags: #OSINT
 ❯ https://namecheckup.com/   
 ```
 
+Alternativa desde el navegador: [UserSearch](https://usersearch.com/) permite investigar nombres de usuario, correos y teléfonos e integra datos OSINT prémium de varios proveedores. Algunas consultas de usuario no requieren cuenta; el acceso completo requiere una cuenta y los datos prémium son de pago.
+
 ## Kali tools 
 
 ```bash 
